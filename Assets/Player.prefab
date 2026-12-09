@@ -139,12 +139,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6d604de90b9137044a552b2a330d3955, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  acceleration: 20
-  jumpForce: 10
+  acceleration: 32
+  jumpForce: 50
   stoppingPoint: 0.1
   stoppingForce: 10
   maxJump: 2
-  maxSpeedX: 10
+  maxSpeedX: 7
 --- !u!50 &7964227261377413048
 Rigidbody2D:
   serializedVersion: 5
@@ -157,7 +157,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 70
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
